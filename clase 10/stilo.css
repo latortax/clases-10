@@ -1,0 +1,22 @@
+.contenedor-grid{
+   display: grid; 
+   grid-template-columns: repeat( 2,1fr);
+   gap: 20px;
+   width: 100%;
+   max-width: 800px;
+}
+.item-grid{ 
+    background-color: rgb(204, 138, 35);
+    color: #000;
+    padding: 40px 20px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 6px .1px  rgba(0,0,0,0.15)
+    }
+    .item-grid:hover{ 
+        transform: translateY(-5px);
+        background-color: rgb(216, 175, 121);(24%,213,129);
+        cursor:pointer;
+    }

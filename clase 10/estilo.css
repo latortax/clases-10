@@ -1,0 +1,14 @@
+.grupo-elemontos{ 
+    display: flex;
+    flex-direction: column;
+}
+  .elemento{
+    font-size: 25px;
+    padding: 20px;
+  }
+@media(min-width: 1024px){
+    .grupo-elemontos{}
+
+}
+
+}
